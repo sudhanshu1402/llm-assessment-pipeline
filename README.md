@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sudhanshu1402/llm-assessment-pipeline/main/assets/hero.svg" width="100%" alt="llm-assessment-pipeline as a git graph: a job goes to GPT-4o-mini, which fails; a fallback branch re-runs the same chain on Gemini 1.5 Flash; Zod checks 4 options with exactly one correct; then it is stored. Two or zero correct options are rejected at the gate." />
+<a href="https://sudhanshu1402.github.io/#demo/llm-assessment-pipeline"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="llm-assessment-pipeline · Which output gets stored? Try the interactive demo."></picture></a>
 
 [![CI](https://github.com/sudhanshu1402/llm-assessment-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/sudhanshu1402/llm-assessment-pipeline/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
